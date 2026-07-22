@@ -97,7 +97,7 @@ const CombosView = ({ payloads, addToast }) => {
   return (
     <div className="space-y-8 md:space-y-12">
 
-      {//Page header and new combo button//}
+      {/* //Page header and new combo button// */}
       <div className="flex items-center justify-between">
         <h2 className="text-4xl font-extrabold tracking-tight text-white">
           Payload <span className="text-ps-blue">Combos</span>
@@ -113,7 +113,7 @@ const CombosView = ({ payloads, addToast }) => {
         )}
       </div>
 
-      {//New combo name form//}
+      {/* //New combo name form// */}
       {showNewForm && (
         <div className="glass-card p-6 rounded-ps-xl border border-ps-blue/40 bg-ps-blue/5">
           <p className="label-caps mb-4">New Combo</p>
@@ -144,7 +144,7 @@ const CombosView = ({ payloads, addToast }) => {
         </div>
       )}
 
-      {//Empty state//}
+      {/* //Empty state// */}
       {combos.length === 0 && !showNewForm && (
         <div className="py-20 border-2 border-dashed border-white/5 rounded-ps-xl flex flex-col items-center justify-center space-y-6 bg-white/[0.01]">
           <Layers className="w-16 h-16 text-white/10" />
@@ -161,7 +161,7 @@ const CombosView = ({ payloads, addToast }) => {
         </div>
       )}
 
-      {//Combo list//}
+      {/* //Combo list// */}
       <div className="space-y-4 md:space-y-6">
         {combos.map(combo => {
           const isEditing = editingId === combo.id
@@ -180,7 +180,7 @@ const CombosView = ({ payloads, addToast }) => {
                 //Edit panel//
                 <div className="p-6 space-y-6">
 
-                  {//Edit header row//}
+                  {/* //Edit header row// */}
                   <div className="flex items-center gap-3">
                     <input
                       type="text"
@@ -205,7 +205,7 @@ const CombosView = ({ payloads, addToast }) => {
                     </button>
                   </div>
 
-                  {//Current payload sequence//}
+                  {/* //Current payload sequence// */}
                   <div className="space-y-2">
                     <p className="label-caps">
                       Sequence
@@ -258,7 +258,7 @@ const CombosView = ({ payloads, addToast }) => {
                     )}
                   </div>
 
-                  {//Payload picker grid//}
+                  {/* //Payload picker grid// */}
                   <div className="space-y-3">
                     <p className="label-caps">Add Payload</p>
                     {visiblePayloads.length === 0 ? (
@@ -290,7 +290,7 @@ const CombosView = ({ payloads, addToast }) => {
                 <div className="p-6">
                   <div className="flex items-start justify-between gap-4 flex-wrap">
 
-                    {//Combo info//}
+                    {/* //Combo info// */}
                     <div className="flex-1 min-w-0">
                       <h3 className="text-2xl font-extrabold text-white tracking-tight truncate">
                         {combo.name}
@@ -302,7 +302,7 @@ const CombosView = ({ payloads, addToast }) => {
                       </p>
                     </div>
 
-                    {//Action buttons//}
+                    {/* //Action buttons// */}
                     <div className="flex items-center gap-2 shrink-0">
                       <button
                         onClick={() => startEdit(combo)}
@@ -358,7 +358,7 @@ const CombosView = ({ payloads, addToast }) => {
                     </div>
                   </div>
 
-                  {//Payload sequence chips//}
+                  {/* //Payload sequence chips// */}
                   {combo.payloads.length > 0 && (
                     <div className="mt-4 flex flex-wrap gap-2">
                       {combo.payloads.map((path, idx) => {
